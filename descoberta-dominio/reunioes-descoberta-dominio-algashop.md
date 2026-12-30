@@ -1,6 +1,6 @@
 # Reuniões de descoberta do domínio — AlgaShop
 
-Documento baseado nas reuniões entre o gerente de e-commerce e o arquiteto de software. Fonte: [documento original no Notion](https://app.notion.com/p/44531a5415e780678b11e33af2e37227).
+Documento baseado nas reuniões entre o gerente de e-commerce e o arquiteto de software.
 
 ## Primeira reunião — Visão geral do negócio
 
