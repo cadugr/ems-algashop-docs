@@ -1,6 +1,6 @@
 <mxfile host="Electron">
   <diagram name="Página-1" id="NQBsvW2qBWF3ijoSt2Xj">
-    <mxGraphModel dx="669" dy="484" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2169" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="669" dy="485" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2169" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -21,7 +21,7 @@
             <mxRectangle height="40" width="100" x="381" y="265" as="alternateBounds" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="cXM9Qcli2Dg_A5JLm4lu-6" parent="cXM9Qcli2Dg_A5JLm4lu-5" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;-id: UUID&lt;/div&gt;-fullName: String&lt;div&gt;-birthDate: LocalDate&lt;br&gt;&lt;div&gt;-email: String&lt;/div&gt;&lt;div&gt;-phone: String&lt;/div&gt;&lt;div&gt;-document: String&lt;/div&gt;&lt;div&gt;-promotionNotificationsAllowed: Boolean&lt;/div&gt;&lt;div&gt;-archived: Boolean&lt;/div&gt;&lt;/div&gt;&lt;div&gt;-registeredAt: OffsetDateTime&lt;/div&gt;&lt;div&gt;-archivedAt: OffsetDateTime&lt;/div&gt;&lt;div&gt;-loyaltyPoints: Integer&lt;/div&gt;" vertex="1">
+        <mxCell id="cXM9Qcli2Dg_A5JLm4lu-6" parent="cXM9Qcli2Dg_A5JLm4lu-5" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;-id: CustomerId&lt;/div&gt;-fullName: FullName&lt;div&gt;-birthDate: BirthDate&lt;br&gt;&lt;div&gt;-email: Email&lt;/div&gt;&lt;div&gt;-phone: Phone&lt;/div&gt;&lt;div&gt;-document: Document&lt;/div&gt;&lt;div&gt;-promotionNotificationsAllowed: Boolean&lt;/div&gt;&lt;div&gt;-archived: Boolean&lt;/div&gt;&lt;/div&gt;&lt;div&gt;-registeredAt: OffsetDateTime&lt;/div&gt;&lt;div&gt;-archivedAt: OffsetDateTime&lt;/div&gt;&lt;div&gt;-loyaltyPoints: LoyaltyPoints&lt;/div&gt;" vertex="1">
           <mxGeometry height="164" width="230" y="35" as="geometry" />
         </mxCell>
         <mxCell id="cXM9Qcli2Dg_A5JLm4lu-7" parent="cXM9Qcli2Dg_A5JLm4lu-5" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;labelPerimeter=1;" value="" vertex="1">
